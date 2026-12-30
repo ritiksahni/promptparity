@@ -1,0 +1,6 @@
+{
+  "action": "create_ticket",
+  "intents": { "where": { "event": "ticket.requested" }, "key": "job.id" },
+  "receipts": { "key": "external_id", "id": "ticket_id" },
+  "compare": { "queue": "team" }
+}

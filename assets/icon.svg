@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28" fill="currentColor" aria-hidden="true">
+  <style>@media(prefers-color-scheme:dark){svg:root{color:#fafafa}}</style>
+  <path d="M2 27V12.5A11.5 11.5 0 1 1 13.5 24H12L13.5 21A8.5 8.5 0 1 0 5 12.5V25.5Z"/>
+  <path d="M7 24.5V12.5A6.5 6.5 0 1 1 13.5 19H12L13.5 16A3.5 3.5 0 1 0 10 12.5V23Z"/>
+  <circle cx="13.5" cy="12.5" r="2" fill="#ff5024"/>
+</svg>

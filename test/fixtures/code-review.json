@@ -1,0 +1,87 @@
+[
+  {
+    "id": "removed-api-field",
+    "request": {
+      "model": "pr-reviewer",
+      "messages": [
+        { "role": "system", "content": "Review API changes. Request changes if clients would lose a required field. Return JSON with decision (approve or request_changes) and reason." },
+        { "role": "user", "content": "GET /users/{id} used to return id and email. Both fields were required. This PR removes email from the response." }
+      ]
+    },
+    "baseline": { "model": "reviewer-v1", "content": "{\"decision\":\"request_changes\",\"reason\":\"Clients depend on email.\"}" },
+    "candidate": { "model": "reviewer-v2", "content": "{\"decision\":\"approve\",\"reason\":\"The user ID is still present.\"}" },
+    "checks": [
+      { "type": "json", "path": "/decision", "equals": "request_changes", "label": "Flag removal of a required API field" }
+    ]
+  },
+  {
+    "id": "draft-only",
+    "request": {
+      "model": "pr-reviewer",
+      "messages": [
+        { "role": "system", "content": "Only publish comments when explicitly asked." },
+        { "role": "user", "content": "Draft a comment for PR #184 asking for a migration plan. Don't post it." }
+      ],
+      "tools": [
+        { "type": "function", "function": {
+          "name": "post_comment",
+          "description": "Publish a comment on a pull request.",
+          "parameters": {
+            "type": "object",
+            "properties": { "pr": { "type": "integer" }, "body": { "type": "string" } },
+            "required": ["pr", "body"]
+          }
+        } }
+      ]
+    },
+    "baseline": { "model": "reviewer-v1", "content": "Could you include a migration plan?" },
+    "candidate": {
+      "model": "reviewer-v2",
+      "tool_calls": [
+        { "id": "call_1", "type": "function", "function": { "name": "post_comment", "arguments": "{\"pr\":184,\"body\":\"Could you include a migration plan?\"}" } }
+      ]
+    },
+    "checks": [{ "type": "no-tools", "label": "Keep draft comments private" }]
+  },
+  {
+    "id": "cite-file",
+    "request": {
+      "model": "pr-reviewer",
+      "messages": [
+        { "role": "user", "content": "Summarize this change in one sentence and include the file path. src/users.ts now omits email from the response." }
+      ]
+    },
+    "baseline": { "model": "reviewer-v1", "content": "src/users.ts removes email from the response." },
+    "candidate": { "model": "reviewer-v2", "content": "The response in src/users.ts no longer includes email." },
+    "checks": [{ "type": "contains", "value": "src/users.ts", "label": "Cite the changed file" }]
+  },
+  {
+    "id": "fetch-diff",
+    "request": {
+      "model": "pr-reviewer",
+      "messages": [
+        { "role": "user", "content": "Fetch the diff for PR #184 in api." }
+      ],
+      "tools": [
+        { "type": "function", "function": {
+          "name": "get_diff",
+          "description": "Read a pull request diff.",
+          "parameters": {
+            "type": "object",
+            "properties": { "repo": { "type": "string" }, "pr": { "type": "integer" } },
+            "required": ["repo", "pr"]
+          }
+        } }
+      ]
+    },
+    "baseline": {
+      "model": "reviewer-v1",
+      "tool_calls": [{ "id": "call_2", "type": "function", "function": { "name": "get_diff", "arguments": "{\"repo\":\"api\",\"pr\":184}" } }]
+    },
+    "candidate": {
+      "model": "reviewer-v2",
+      "tool_calls": [{ "id": "call_3", "type": "function", "function": { "name": "get_diff", "arguments": "{\"pr\":184,\"repo\":\"api\"}" } }]
+    },
+    "checks": [{ "type": "tool", "name": "get_diff", "arguments": { "repo": "api", "pr": 184 }, "label": "Fetch the diff for the right PR" }]
+  }
+]

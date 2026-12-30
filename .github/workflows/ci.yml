@@ -1,0 +1,55 @@
+name: CI
+on: [push, pull_request]
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        node: [22, 24]
+        os: [ubuntu-latest, macos-latest]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: ${{ matrix.node }}
+          package-manager-cache: false
+      - run: npm test
+      - run: npm run test:package
+
+  action:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./
+        with:
+          suite: examples/pass.json
+          out: passed
+      - id: regression
+        uses: ./
+        continue-on-error: true
+        with:
+          suite: test/fixtures/code-review.json
+      - name: Check that the regression blocked the migration
+        env:
+          OUTCOME: ${{ steps.regression.outcome }}
+          VERDICT: ${{ steps.regression.outputs.verdict }}
+          COUNT: ${{ steps.regression.outputs.regressions }}
+        run: |
+          test "$OUTCOME" = failure
+          test "$VERDICT" = blocked
+          test "$COUNT" = 2
+          cd migration-report
+          sha256sum -c SHA256SUMS
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: sample-migration-evidence
+          path: migration-report/
+          if-no-files-found: error

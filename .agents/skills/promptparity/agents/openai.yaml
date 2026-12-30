@@ -1,0 +1,4 @@
+interface:
+  display_name: "PromptParity"
+  short_description: "Reproduce failed agent runs offline"
+  default_prompt: "Use $promptparity to reproduce my agent’s failure from a saved run and verify the fix."

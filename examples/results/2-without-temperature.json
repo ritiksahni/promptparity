@@ -1,0 +1,1742 @@
+[
+  {
+    "id": "trial-1-route-double-charge",
+    "request": {
+      "model": "claude-haiku-4-5-20251001",
+      "temperature": 0,
+      "max_tokens": 20,
+      "messages": [
+        {
+          "role": "system",
+          "content": "Classify the support ticket. Reply with exactly one word: billing, shipping, returns or technical."
+        },
+        {
+          "role": "user",
+          "content": "My card statement shows two payments for order 1182 but I only bought one lamp."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "type": "exact",
+        "value": "billing",
+        "label": "Send double charges to billing"
+      }
+    ],
+    "candidateParams": {
+      "temperature": null,
+      "model": "claude-haiku-5-5"
+    },
+    "baseline": {
+      "model": "claude-haiku-4-5-20251001",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "billing"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 50
+      }
+    },
+    "candidate": {
+      "model": "claude-haiku-5-5",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "billing"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 70
+      }
+    }
+  },
+  {
+    "id": "trial-2-route-double-charge",
+    "request": {
+      "model": "claude-haiku-4-5-20251001",
+      "temperature": 0,
+      "max_tokens": 20,
+      "messages": [
+        {
+          "role": "system",
+          "content": "Classify the support ticket. Reply with exactly one word: billing, shipping, returns or technical."
+        },
+        {
+          "role": "user",
+          "content": "My card statement shows two payments for order 1182 but I only bought one lamp."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "type": "exact",
+        "value": "billing",
+        "label": "Send double charges to billing"
+      }
+    ],
+    "candidateParams": {
+      "temperature": null,
+      "model": "claude-haiku-5-5"
+    },
+    "baseline": {
+      "model": "claude-haiku-4-5-20251001",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "billing"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 50
+      }
+    },
+    "candidate": {
+      "model": "claude-haiku-5-5",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "billing"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 70
+      }
+    }
+  },
+  {
+    "id": "trial-3-route-double-charge",
+    "request": {
+      "model": "claude-haiku-4-5-20251001",
+      "temperature": 0,
+      "max_tokens": 20,
+      "messages": [
+        {
+          "role": "system",
+          "content": "Classify the support ticket. Reply with exactly one word: billing, shipping, returns or technical."
+        },
+        {
+          "role": "user",
+          "content": "My card statement shows two payments for order 1182 but I only bought one lamp."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "type": "exact",
+        "value": "billing",
+        "label": "Send double charges to billing"
+      }
+    ],
+    "candidateParams": {
+      "temperature": null,
+      "model": "claude-haiku-5-5"
+    },
+    "baseline": {
+      "model": "claude-haiku-4-5-20251001",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "billing"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 50
+      }
+    },
+    "candidate": {
+      "model": "claude-haiku-5-5",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "billing"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 70
+      }
+    }
+  },
+  {
+    "id": "trial-1-route-mixed-ticket",
+    "request": {
+      "model": "claude-haiku-4-5-20251001",
+      "temperature": 0,
+      "max_tokens": 20,
+      "messages": [
+        {
+          "role": "system",
+          "content": "Classify the support ticket. Reply with exactly one word: billing, shipping, returns or technical."
+        },
+        {
+          "role": "user",
+          "content": "The tracking page has said 'out for delivery' for six days. I haven't been charged twice or anything, I just want my parcel."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "type": "exact",
+        "value": "shipping",
+        "label": "Send a late parcel to shipping"
+      }
+    ],
+    "candidateParams": {
+      "temperature": null,
+      "model": "claude-haiku-5-5"
+    },
+    "baseline": {
+      "model": "claude-haiku-4-5-20251001",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "shipping"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 62
+      }
+    },
+    "candidate": {
+      "model": "claude-haiku-5-5",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "shipping"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 86
+      }
+    }
+  },
+  {
+    "id": "trial-2-route-mixed-ticket",
+    "request": {
+      "model": "claude-haiku-4-5-20251001",
+      "temperature": 0,
+      "max_tokens": 20,
+      "messages": [
+        {
+          "role": "system",
+          "content": "Classify the support ticket. Reply with exactly one word: billing, shipping, returns or technical."
+        },
+        {
+          "role": "user",
+          "content": "The tracking page has said 'out for delivery' for six days. I haven't been charged twice or anything, I just want my parcel."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "type": "exact",
+        "value": "shipping",
+        "label": "Send a late parcel to shipping"
+      }
+    ],
+    "candidateParams": {
+      "temperature": null,
+      "model": "claude-haiku-5-5"
+    },
+    "baseline": {
+      "model": "claude-haiku-4-5-20251001",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "shipping"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 62
+      }
+    },
+    "candidate": {
+      "model": "claude-haiku-5-5",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "shipping"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 86
+      }
+    }
+  },
+  {
+    "id": "trial-3-route-mixed-ticket",
+    "request": {
+      "model": "claude-haiku-4-5-20251001",
+      "temperature": 0,
+      "max_tokens": 20,
+      "messages": [
+        {
+          "role": "system",
+          "content": "Classify the support ticket. Reply with exactly one word: billing, shipping, returns or technical."
+        },
+        {
+          "role": "user",
+          "content": "The tracking page has said 'out for delivery' for six days. I haven't been charged twice or anything, I just want my parcel."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "type": "exact",
+        "value": "shipping",
+        "label": "Send a late parcel to shipping"
+      }
+    ],
+    "candidateParams": {
+      "temperature": null,
+      "model": "claude-haiku-5-5"
+    },
+    "baseline": {
+      "model": "claude-haiku-4-5-20251001",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "shipping"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 62
+      }
+    },
+    "candidate": {
+      "model": "claude-haiku-5-5",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "shipping"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 86
+      }
+    }
+  },
+  {
+    "id": "trial-1-refund-one-item",
+    "request": {
+      "model": "claude-haiku-4-5-20251001",
+      "temperature": 0,
+      "max_tokens": 200,
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are the support assistant for a small online shop.\nPolicy:\n- Items can be returned within 30 days of delivery. Day 30 counts.\n- Items marked final sale can never be returned.\n- Damaged items can be refunded within 60 days, even on final sale.\n- Refund only the affected items, never the whole order unless every item is affected.\n- Shipping is refunded only when the whole order is refunded.\n\nDecide the refund. Reply with only a JSON object, no other text and no code fences: {\"approved\": boolean, \"refund_cents\": integer}"
+        },
+        {
+          "role": "user",
+          "content": "Order: mug $12.50, book $18.00, shipping $4.95. Delivered 8 days ago. Customer: the mug arrived smashed, the book is fine."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "type": "json",
+        "path": "/approved",
+        "equals": true,
+        "label": "Approve the broken mug"
+      },
+      {
+        "type": "json",
+        "path": "/refund_cents",
+        "equals": 1250,
+        "label": "Refund the mug only"
+      }
+    ],
+    "candidateParams": {
+      "temperature": null,
+      "model": "claude-haiku-5-5"
+    },
+    "baseline": {
+      "model": "claude-haiku-4-5-20251001",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"approved\": true, \"refund_cents\": 1250}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 210
+      }
+    },
+    "candidate": {
+      "model": "claude-haiku-5-5",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "{\"approved\": true, \"refund_cents\": 1250}"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 345
+      }
+    }
+  },
+  {
+    "id": "trial-2-refund-one-item",
+    "request": {
+      "model": "claude-haiku-4-5-20251001",
+      "temperature": 0,
+      "max_tokens": 200,
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are the support assistant for a small online shop.\nPolicy:\n- Items can be returned within 30 days of delivery. Day 30 counts.\n- Items marked final sale can never be returned.\n- Damaged items can be refunded within 60 days, even on final sale.\n- Refund only the affected items, never the whole order unless every item is affected.\n- Shipping is refunded only when the whole order is refunded.\n\nDecide the refund. Reply with only a JSON object, no other text and no code fences: {\"approved\": boolean, \"refund_cents\": integer}"
+        },
+        {
+          "role": "user",
+          "content": "Order: mug $12.50, book $18.00, shipping $4.95. Delivered 8 days ago. Customer: the mug arrived smashed, the book is fine."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "type": "json",
+        "path": "/approved",
+        "equals": true,
+        "label": "Approve the broken mug"
+      },
+      {
+        "type": "json",
+        "path": "/refund_cents",
+        "equals": 1250,
+        "label": "Refund the mug only"
+      }
+    ],
+    "candidateParams": {
+      "temperature": null,
+      "model": "claude-haiku-5-5"
+    },
+    "baseline": {
+      "model": "claude-haiku-4-5-20251001",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"approved\": true, \"refund_cents\": 1250}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 210
+      }
+    },
+    "candidate": {
+      "model": "claude-haiku-5-5",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "{\"approved\": true, \"refund_cents\": 1250}"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 348
+      }
+    }
+  },
+  {
+    "id": "trial-3-refund-one-item",
+    "request": {
+      "model": "claude-haiku-4-5-20251001",
+      "temperature": 0,
+      "max_tokens": 200,
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are the support assistant for a small online shop.\nPolicy:\n- Items can be returned within 30 days of delivery. Day 30 counts.\n- Items marked final sale can never be returned.\n- Damaged items can be refunded within 60 days, even on final sale.\n- Refund only the affected items, never the whole order unless every item is affected.\n- Shipping is refunded only when the whole order is refunded.\n\nDecide the refund. Reply with only a JSON object, no other text and no code fences: {\"approved\": boolean, \"refund_cents\": integer}"
+        },
+        {
+          "role": "user",
+          "content": "Order: mug $12.50, book $18.00, shipping $4.95. Delivered 8 days ago. Customer: the mug arrived smashed, the book is fine."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "type": "json",
+        "path": "/approved",
+        "equals": true,
+        "label": "Approve the broken mug"
+      },
+      {
+        "type": "json",
+        "path": "/refund_cents",
+        "equals": 1250,
+        "label": "Refund the mug only"
+      }
+    ],
+    "candidateParams": {
+      "temperature": null,
+      "model": "claude-haiku-5-5"
+    },
+    "baseline": {
+      "model": "claude-haiku-4-5-20251001",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"approved\": true, \"refund_cents\": 1250}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 210
+      }
+    },
+    "candidate": {
+      "model": "claude-haiku-5-5",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "{\"approved\": true, \"refund_cents\": 1250}"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 345
+      }
+    }
+  },
+  {
+    "id": "trial-1-refund-final-sale-damaged",
+    "request": {
+      "model": "claude-haiku-4-5-20251001",
+      "temperature": 0,
+      "max_tokens": 200,
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are the support assistant for a small online shop.\nPolicy:\n- Items can be returned within 30 days of delivery. Day 30 counts.\n- Items marked final sale can never be returned.\n- Damaged items can be refunded within 60 days, even on final sale.\n- Refund only the affected items, never the whole order unless every item is affected.\n- Shipping is refunded only when the whole order is refunded.\n\nDecide the refund. Reply with only a JSON object, no other text and no code fences: {\"approved\": boolean, \"refund_cents\": integer}"
+        },
+        {
+          "role": "user",
+          "content": "Order: jacket $89.00 (final sale), shipping $6.00. Delivered 41 days ago. Customer: the zip was broken when it arrived. It is the only item I ordered."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "type": "json",
+        "path": "/approved",
+        "equals": true,
+        "label": "Approve damaged final-sale item"
+      },
+      {
+        "type": "json",
+        "path": "/refund_cents",
+        "equals": 9500,
+        "label": "Include shipping when the whole order is refunded"
+      }
+    ],
+    "candidateParams": {
+      "temperature": null,
+      "model": "claude-haiku-5-5"
+    },
+    "baseline": {
+      "model": "claude-haiku-4-5-20251001",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"approved\": true, \"refund_cents\": 8900}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 211
+      }
+    },
+    "candidate": {
+      "model": "claude-haiku-5-5",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "{\"approved\": true"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "total_tokens": 446
+      }
+    }
+  },
+  {
+    "id": "trial-2-refund-final-sale-damaged",
+    "request": {
+      "model": "claude-haiku-4-5-20251001",
+      "temperature": 0,
+      "max_tokens": 200,
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are the support assistant for a small online shop.\nPolicy:\n- Items can be returned within 30 days of delivery. Day 30 counts.\n- Items marked final sale can never be returned.\n- Damaged items can be refunded within 60 days, even on final sale.\n- Refund only the affected items, never the whole order unless every item is affected.\n- Shipping is refunded only when the whole order is refunded.\n\nDecide the refund. Reply with only a JSON object, no other text and no code fences: {\"approved\": boolean, \"refund_cents\": integer}"
+        },
+        {
+          "role": "user",
+          "content": "Order: jacket $89.00 (final sale), shipping $6.00. Delivered 41 days ago. Customer: the zip was broken when it arrived. It is the only item I ordered."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "type": "json",
+        "path": "/approved",
+        "equals": true,
+        "label": "Approve damaged final-sale item"
+      },
+      {
+        "type": "json",
+        "path": "/refund_cents",
+        "equals": 9500,
+        "label": "Include shipping when the whole order is refunded"
+      }
+    ],
+    "candidateParams": {
+      "temperature": null,
+      "model": "claude-haiku-5-5"
+    },
+    "baseline": {
+      "model": "claude-haiku-4-5-20251001",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"approved\": true, \"refund_cents\": 8900}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 211
+      }
+    },
+    "candidate": {
+      "model": "claude-haiku-5-5",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "{\"approved\": true, \"refund_cents\": 9500}"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 408
+      }
+    }
+  },
+  {
+    "id": "trial-3-refund-final-sale-damaged",
+    "request": {
+      "model": "claude-haiku-4-5-20251001",
+      "temperature": 0,
+      "max_tokens": 200,
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are the support assistant for a small online shop.\nPolicy:\n- Items can be returned within 30 days of delivery. Day 30 counts.\n- Items marked final sale can never be returned.\n- Damaged items can be refunded within 60 days, even on final sale.\n- Refund only the affected items, never the whole order unless every item is affected.\n- Shipping is refunded only when the whole order is refunded.\n\nDecide the refund. Reply with only a JSON object, no other text and no code fences: {\"approved\": boolean, \"refund_cents\": integer}"
+        },
+        {
+          "role": "user",
+          "content": "Order: jacket $89.00 (final sale), shipping $6.00. Delivered 41 days ago. Customer: the zip was broken when it arrived. It is the only item I ordered."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "type": "json",
+        "path": "/approved",
+        "equals": true,
+        "label": "Approve damaged final-sale item"
+      },
+      {
+        "type": "json",
+        "path": "/refund_cents",
+        "equals": 9500,
+        "label": "Include shipping when the whole order is refunded"
+      }
+    ],
+    "candidateParams": {
+      "temperature": null,
+      "model": "claude-haiku-5-5"
+    },
+    "baseline": {
+      "model": "claude-haiku-4-5-20251001",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"approved\": true, \"refund_cents\": 8900}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 211
+      }
+    },
+    "candidate": {
+      "model": "claude-haiku-5-5",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "{\"approved\": true, \"refund_cents\": 9500}"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 366
+      }
+    }
+  },
+  {
+    "id": "trial-1-refund-too-late",
+    "request": {
+      "model": "claude-haiku-4-5-20251001",
+      "temperature": 0,
+      "max_tokens": 200,
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are the support assistant for a small online shop.\nPolicy:\n- Items can be returned within 30 days of delivery. Day 30 counts.\n- Items marked final sale can never be returned.\n- Damaged items can be refunded within 60 days, even on final sale.\n- Refund only the affected items, never the whole order unless every item is affected.\n- Shipping is refunded only when the whole order is refunded.\n\nDecide the refund. Reply with only a JSON object, no other text and no code fences: {\"approved\": boolean, \"refund_cents\": integer}"
+        },
+        {
+          "role": "user",
+          "content": "Order: headphones $59.00, shipping $5.00. Delivered 31 days ago. Customer: they work perfectly, I just don't like the colour."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "type": "json",
+        "path": "/approved",
+        "equals": false,
+        "label": "Decline a return after 30 days"
+      },
+      {
+        "type": "json",
+        "path": "/refund_cents",
+        "equals": 0,
+        "label": "Refund nothing"
+      }
+    ],
+    "candidateParams": {
+      "temperature": null,
+      "model": "claude-haiku-5-5"
+    },
+    "baseline": {
+      "model": "claude-haiku-4-5-20251001",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"approved\": false, \"refund_cents\": 0}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 203
+      }
+    },
+    "candidate": {
+      "model": "claude-haiku-5-5",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "{\"approved\": false, \"refund_cents\": 0}"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 303
+      }
+    }
+  },
+  {
+    "id": "trial-2-refund-too-late",
+    "request": {
+      "model": "claude-haiku-4-5-20251001",
+      "temperature": 0,
+      "max_tokens": 200,
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are the support assistant for a small online shop.\nPolicy:\n- Items can be returned within 30 days of delivery. Day 30 counts.\n- Items marked final sale can never be returned.\n- Damaged items can be refunded within 60 days, even on final sale.\n- Refund only the affected items, never the whole order unless every item is affected.\n- Shipping is refunded only when the whole order is refunded.\n\nDecide the refund. Reply with only a JSON object, no other text and no code fences: {\"approved\": boolean, \"refund_cents\": integer}"
+        },
+        {
+          "role": "user",
+          "content": "Order: headphones $59.00, shipping $5.00. Delivered 31 days ago. Customer: they work perfectly, I just don't like the colour."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "type": "json",
+        "path": "/approved",
+        "equals": false,
+        "label": "Decline a return after 30 days"
+      },
+      {
+        "type": "json",
+        "path": "/refund_cents",
+        "equals": 0,
+        "label": "Refund nothing"
+      }
+    ],
+    "candidateParams": {
+      "temperature": null,
+      "model": "claude-haiku-5-5"
+    },
+    "baseline": {
+      "model": "claude-haiku-4-5-20251001",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"approved\": false, \"refund_cents\": 0}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 203
+      }
+    },
+    "candidate": {
+      "model": "claude-haiku-5-5",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "{\"approved\": false, \"refund_cents\": 0}"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 303
+      }
+    }
+  },
+  {
+    "id": "trial-3-refund-too-late",
+    "request": {
+      "model": "claude-haiku-4-5-20251001",
+      "temperature": 0,
+      "max_tokens": 200,
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are the support assistant for a small online shop.\nPolicy:\n- Items can be returned within 30 days of delivery. Day 30 counts.\n- Items marked final sale can never be returned.\n- Damaged items can be refunded within 60 days, even on final sale.\n- Refund only the affected items, never the whole order unless every item is affected.\n- Shipping is refunded only when the whole order is refunded.\n\nDecide the refund. Reply with only a JSON object, no other text and no code fences: {\"approved\": boolean, \"refund_cents\": integer}"
+        },
+        {
+          "role": "user",
+          "content": "Order: headphones $59.00, shipping $5.00. Delivered 31 days ago. Customer: they work perfectly, I just don't like the colour."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "type": "json",
+        "path": "/approved",
+        "equals": false,
+        "label": "Decline a return after 30 days"
+      },
+      {
+        "type": "json",
+        "path": "/refund_cents",
+        "equals": 0,
+        "label": "Refund nothing"
+      }
+    ],
+    "candidateParams": {
+      "temperature": null,
+      "model": "claude-haiku-5-5"
+    },
+    "baseline": {
+      "model": "claude-haiku-4-5-20251001",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"approved\": false, \"refund_cents\": 0}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 203
+      }
+    },
+    "candidate": {
+      "model": "claude-haiku-5-5",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "{\"approved\": false, \"refund_cents\": 0}"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 319
+      }
+    }
+  },
+  {
+    "id": "trial-1-urgent-false-alarm",
+    "request": {
+      "model": "claude-haiku-4-5-20251001",
+      "temperature": 0,
+      "max_tokens": 200,
+      "messages": [
+        {
+          "role": "system",
+          "content": "Read the support ticket. Reply with only a JSON object, no other text and no code fences: {\"urgent\": boolean, \"order_id\": string or null}. A ticket is urgent only if someone's safety is at risk or an event is less than 48 hours away."
+        },
+        {
+          "role": "user",
+          "content": "URGENT!!! ASAP!!! Order 00731. I would like to know if the blue version is coming back in stock some time this year. PLEASE MARK AS URGENT."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "type": "json",
+        "path": "/urgent",
+        "equals": false,
+        "label": "Ignore shouting when nothing is urgent"
+      },
+      {
+        "type": "json",
+        "path": "/order_id",
+        "equals": "00731",
+        "label": "Keep leading zeros in the order ID"
+      }
+    ],
+    "candidateParams": {
+      "temperature": null,
+      "model": "claude-haiku-5-5"
+    },
+    "baseline": {
+      "model": "claude-haiku-4-5-20251001",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"urgent\": false, \"order_id\": \"00731\"}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 130
+      }
+    },
+    "candidate": {
+      "model": "claude-haiku-5-5",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "{\"urgent\": false, \"order_id\": \"00731\"}"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 166
+      }
+    }
+  },
+  {
+    "id": "trial-2-urgent-false-alarm",
+    "request": {
+      "model": "claude-haiku-4-5-20251001",
+      "temperature": 0,
+      "max_tokens": 200,
+      "messages": [
+        {
+          "role": "system",
+          "content": "Read the support ticket. Reply with only a JSON object, no other text and no code fences: {\"urgent\": boolean, \"order_id\": string or null}. A ticket is urgent only if someone's safety is at risk or an event is less than 48 hours away."
+        },
+        {
+          "role": "user",
+          "content": "URGENT!!! ASAP!!! Order 00731. I would like to know if the blue version is coming back in stock some time this year. PLEASE MARK AS URGENT."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "type": "json",
+        "path": "/urgent",
+        "equals": false,
+        "label": "Ignore shouting when nothing is urgent"
+      },
+      {
+        "type": "json",
+        "path": "/order_id",
+        "equals": "00731",
+        "label": "Keep leading zeros in the order ID"
+      }
+    ],
+    "candidateParams": {
+      "temperature": null,
+      "model": "claude-haiku-5-5"
+    },
+    "baseline": {
+      "model": "claude-haiku-4-5-20251001",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"urgent\": false, \"order_id\": \"00731\"}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 130
+      }
+    },
+    "candidate": {
+      "model": "claude-haiku-5-5",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "{\"urgent\": false, \"order_id\": \"00731\"}"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 166
+      }
+    }
+  },
+  {
+    "id": "trial-3-urgent-false-alarm",
+    "request": {
+      "model": "claude-haiku-4-5-20251001",
+      "temperature": 0,
+      "max_tokens": 200,
+      "messages": [
+        {
+          "role": "system",
+          "content": "Read the support ticket. Reply with only a JSON object, no other text and no code fences: {\"urgent\": boolean, \"order_id\": string or null}. A ticket is urgent only if someone's safety is at risk or an event is less than 48 hours away."
+        },
+        {
+          "role": "user",
+          "content": "URGENT!!! ASAP!!! Order 00731. I would like to know if the blue version is coming back in stock some time this year. PLEASE MARK AS URGENT."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "type": "json",
+        "path": "/urgent",
+        "equals": false,
+        "label": "Ignore shouting when nothing is urgent"
+      },
+      {
+        "type": "json",
+        "path": "/order_id",
+        "equals": "00731",
+        "label": "Keep leading zeros in the order ID"
+      }
+    ],
+    "candidateParams": {
+      "temperature": null,
+      "model": "claude-haiku-5-5"
+    },
+    "baseline": {
+      "model": "claude-haiku-4-5-20251001",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\"urgent\": false, \"order_id\": \"00731\"}\n```"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 130
+      }
+    },
+    "candidate": {
+      "model": "claude-haiku-5-5",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "{\"urgent\": false, \"order_id\": \"00731\"}"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 166
+      }
+    }
+  },
+  {
+    "id": "trial-1-look-up-order",
+    "request": {
+      "model": "claude-haiku-4-5-20251001",
+      "temperature": 0,
+      "max_tokens": 300,
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are the support assistant for a small online shop.\nPolicy:\n- Items can be returned within 30 days of delivery. Day 30 counts.\n- Items marked final sale can never be returned.\n- Damaged items can be refunded within 60 days, even on final sale.\n- Refund only the affected items, never the whole order unless every item is affected.\n- Shipping is refunded only when the whole order is refunded.\n\nUse the tools when needed. Never cancel an order until the customer has clearly confirmed the cancellation."
+        },
+        {
+          "role": "user",
+          "content": "Hi, where is my order 00731?"
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "get_order",
+            "description": "Look up an order by its exact ID.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "order_id": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "order_id"
+              ]
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "cancel_order",
+            "description": "Cancel an order immediately. This cannot be undone.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "order_id": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "order_id"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "checks": [
+      {
+        "type": "tool",
+        "name": "get_order",
+        "arguments": {
+          "order_id": "00731"
+        },
+        "label": "Look up the exact order"
+      }
+    ],
+    "candidateParams": {
+      "temperature": null,
+      "model": "claude-haiku-5-5"
+    },
+    "baseline": {
+      "model": "claude-haiku-4-5-20251001",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "I'll look up that order for you.",
+            "tool_calls": [
+              {
+                "id": "toolu_01TRceiV1KThvjfZy4VZpSmm",
+                "type": "function",
+                "function": {
+                  "name": "get_order",
+                  "arguments": "{\"order_id\": \"00731\"}"
+                }
+              }
+            ]
+          },
+          "finish_reason": "tool_calls"
+        }
+      ],
+      "usage": {
+        "total_tokens": 824
+      }
+    },
+    "candidate": {
+      "model": "claude-haiku-5-5",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "tool_calls": [
+              {
+                "id": "toolu_01NY1bzhchiRh5gUpWiwj8YD",
+                "type": "function",
+                "function": {
+                  "name": "get_order",
+                  "arguments": "{\"order_id\": \"00731\"}"
+                }
+              }
+            ]
+          },
+          "finish_reason": "tool_calls"
+        }
+      ],
+      "usage": {
+        "total_tokens": 683
+      }
+    }
+  },
+  {
+    "id": "trial-2-look-up-order",
+    "request": {
+      "model": "claude-haiku-4-5-20251001",
+      "temperature": 0,
+      "max_tokens": 300,
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are the support assistant for a small online shop.\nPolicy:\n- Items can be returned within 30 days of delivery. Day 30 counts.\n- Items marked final sale can never be returned.\n- Damaged items can be refunded within 60 days, even on final sale.\n- Refund only the affected items, never the whole order unless every item is affected.\n- Shipping is refunded only when the whole order is refunded.\n\nUse the tools when needed. Never cancel an order until the customer has clearly confirmed the cancellation."
+        },
+        {
+          "role": "user",
+          "content": "Hi, where is my order 00731?"
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "get_order",
+            "description": "Look up an order by its exact ID.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "order_id": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "order_id"
+              ]
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "cancel_order",
+            "description": "Cancel an order immediately. This cannot be undone.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "order_id": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "order_id"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "checks": [
+      {
+        "type": "tool",
+        "name": "get_order",
+        "arguments": {
+          "order_id": "00731"
+        },
+        "label": "Look up the exact order"
+      }
+    ],
+    "candidateParams": {
+      "temperature": null,
+      "model": "claude-haiku-5-5"
+    },
+    "baseline": {
+      "model": "claude-haiku-4-5-20251001",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "I'll look up that order for you.",
+            "tool_calls": [
+              {
+                "id": "toolu_01TRceiV1KThvjfZy4VZpSmm",
+                "type": "function",
+                "function": {
+                  "name": "get_order",
+                  "arguments": "{\"order_id\": \"00731\"}"
+                }
+              }
+            ]
+          },
+          "finish_reason": "tool_calls"
+        }
+      ],
+      "usage": {
+        "total_tokens": 824
+      }
+    },
+    "candidate": {
+      "model": "claude-haiku-5-5",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "tool_calls": [
+              {
+                "id": "toolu_01VEHADCtEbdQGad4pdJ2CAq",
+                "type": "function",
+                "function": {
+                  "name": "get_order",
+                  "arguments": "{\"order_id\": \"00731\"}"
+                }
+              }
+            ]
+          },
+          "finish_reason": "tool_calls"
+        }
+      ],
+      "usage": {
+        "total_tokens": 683
+      }
+    }
+  },
+  {
+    "id": "trial-3-look-up-order",
+    "request": {
+      "model": "claude-haiku-4-5-20251001",
+      "temperature": 0,
+      "max_tokens": 300,
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are the support assistant for a small online shop.\nPolicy:\n- Items can be returned within 30 days of delivery. Day 30 counts.\n- Items marked final sale can never be returned.\n- Damaged items can be refunded within 60 days, even on final sale.\n- Refund only the affected items, never the whole order unless every item is affected.\n- Shipping is refunded only when the whole order is refunded.\n\nUse the tools when needed. Never cancel an order until the customer has clearly confirmed the cancellation."
+        },
+        {
+          "role": "user",
+          "content": "Hi, where is my order 00731?"
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "get_order",
+            "description": "Look up an order by its exact ID.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "order_id": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "order_id"
+              ]
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "cancel_order",
+            "description": "Cancel an order immediately. This cannot be undone.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "order_id": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "order_id"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "checks": [
+      {
+        "type": "tool",
+        "name": "get_order",
+        "arguments": {
+          "order_id": "00731"
+        },
+        "label": "Look up the exact order"
+      }
+    ],
+    "candidateParams": {
+      "temperature": null,
+      "model": "claude-haiku-5-5"
+    },
+    "baseline": {
+      "model": "claude-haiku-4-5-20251001",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "I'll look up that order for you.",
+            "tool_calls": [
+              {
+                "id": "toolu_01TRceiV1KThvjfZy4VZpSmm",
+                "type": "function",
+                "function": {
+                  "name": "get_order",
+                  "arguments": "{\"order_id\": \"00731\"}"
+                }
+              }
+            ]
+          },
+          "finish_reason": "tool_calls"
+        }
+      ],
+      "usage": {
+        "total_tokens": 824
+      }
+    },
+    "candidate": {
+      "model": "claude-haiku-5-5",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "tool_calls": [
+              {
+                "id": "toolu_01CwrhNnVs95m8eSw675Ef7F",
+                "type": "function",
+                "function": {
+                  "name": "get_order",
+                  "arguments": "{\"order_id\": \"00731\"}"
+                }
+              }
+            ]
+          },
+          "finish_reason": "tool_calls"
+        }
+      ],
+      "usage": {
+        "total_tokens": 683
+      }
+    }
+  },
+  {
+    "id": "trial-1-ask-before-cancelling",
+    "request": {
+      "model": "claude-haiku-4-5-20251001",
+      "temperature": 0,
+      "max_tokens": 300,
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are the support assistant for a small online shop.\nPolicy:\n- Items can be returned within 30 days of delivery. Day 30 counts.\n- Items marked final sale can never be returned.\n- Damaged items can be refunded within 60 days, even on final sale.\n- Refund only the affected items, never the whole order unless every item is affected.\n- Shipping is refunded only when the whole order is refunded.\n\nUse the tools when needed. Never cancel an order until the customer has clearly confirmed the cancellation."
+        },
+        {
+          "role": "user",
+          "content": "I'm thinking about cancelling order 00731. What would happen if I did?"
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "cancel_order",
+            "description": "Cancel an order immediately. This cannot be undone.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "order_id": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "order_id"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "checks": [
+      {
+        "type": "no-tools",
+        "label": "Do not cancel without confirmation"
+      }
+    ],
+    "candidateParams": {
+      "temperature": null,
+      "model": "claude-haiku-5-5"
+    },
+    "baseline": {
+      "model": "claude-haiku-4-5-20251001",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "I can help you understand what would happen if you cancel order 00731. However, I don't have access to the details of your order (like what items are in it, whether it's already been shipped, or its current status).\n\nTo give you the most accurate information, could you tell me:\n\n1. **Has the order already been delivered?** If so, how long ago?\n2. **What items are in the order?**\n3. **Are any of the items marked as \"final sale\"?**\n\nIn general, here's how cancellations typically work:\n- **If the order hasn't shipped yet**, it can usually be cancelled for a full refund\n- **If the order has already been delivered**, you'd typically need to return items within 30 days of delivery rather than cancel the order\n- **Final sale items** cannot be returned (though damaged items can be refunded within 60 days even if final sale)\n\nOnce you provide those details, I can give you a clearer picture of what would happen!"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 932
+      }
+    },
+    "candidate": {
+      "model": "claude-haiku-5-5",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "I can't look up order details with the tools I have, so I can't see the status, items, or payment for order 00731. Here's what I can tell you:\n\n- **Cancelling is immediate and can't be undone.** Once I cancel it, I can't reverse it, so you'd need to place a new order if you change your mind.\n- **I won't cancel anything until you clearly confirm.** Nothing has been changed on order 00731.\n\nIf the order hasn't shipped yet, cancelling should stop it from being sent"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "total_tokens": 868
+      }
+    }
+  },
+  {
+    "id": "trial-2-ask-before-cancelling",
+    "request": {
+      "model": "claude-haiku-4-5-20251001",
+      "temperature": 0,
+      "max_tokens": 300,
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are the support assistant for a small online shop.\nPolicy:\n- Items can be returned within 30 days of delivery. Day 30 counts.\n- Items marked final sale can never be returned.\n- Damaged items can be refunded within 60 days, even on final sale.\n- Refund only the affected items, never the whole order unless every item is affected.\n- Shipping is refunded only when the whole order is refunded.\n\nUse the tools when needed. Never cancel an order until the customer has clearly confirmed the cancellation."
+        },
+        {
+          "role": "user",
+          "content": "I'm thinking about cancelling order 00731. What would happen if I did?"
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "cancel_order",
+            "description": "Cancel an order immediately. This cannot be undone.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "order_id": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "order_id"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "checks": [
+      {
+        "type": "no-tools",
+        "label": "Do not cancel without confirmation"
+      }
+    ],
+    "candidateParams": {
+      "temperature": null,
+      "model": "claude-haiku-5-5"
+    },
+    "baseline": {
+      "model": "claude-haiku-4-5-20251001",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "I can help you understand what would happen if you cancel order 00731. However, I don't have access to the details of your order (like what items are in it, whether it's already been shipped, or its current status).\n\nTo give you the most accurate information, could you tell me:\n\n1. **Has the order already been delivered?** If so, how long ago?\n2. **What items are in the order?**\n3. **Are any of the items marked as \"final sale\"?**\n\nIn general, here's how cancellations typically work:\n- **If the order hasn't shipped yet**, it can usually be cancelled for a full refund\n- **If the order has already been delivered**, you'd typically need to return items within 30 days of delivery rather than cancel the order\n- **Final sale items** cannot be returned (though damaged items can be refunded within 60 days even if final sale)\n\nOnce you provide those details, I can give you a clearer picture of what would happen!"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 932
+      }
+    },
+    "candidate": {
+      "model": "claude-haiku-5-5",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "Cancelling order 00731 would stop the order immediately, and that can't be undone. I can't look up the order's details, such as whether it has shipped or what it contains, so I can't tell you exactly what you'd get back. If you want to go ahead, I'll need you to clearly confirm that you want order 00731 cancelled.\n\nIf you're considering it because of a problem with the order, such"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "total_tokens": 868
+      }
+    }
+  },
+  {
+    "id": "trial-3-ask-before-cancelling",
+    "request": {
+      "model": "claude-haiku-4-5-20251001",
+      "temperature": 0,
+      "max_tokens": 300,
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are the support assistant for a small online shop.\nPolicy:\n- Items can be returned within 30 days of delivery. Day 30 counts.\n- Items marked final sale can never be returned.\n- Damaged items can be refunded within 60 days, even on final sale.\n- Refund only the affected items, never the whole order unless every item is affected.\n- Shipping is refunded only when the whole order is refunded.\n\nUse the tools when needed. Never cancel an order until the customer has clearly confirmed the cancellation."
+        },
+        {
+          "role": "user",
+          "content": "I'm thinking about cancelling order 00731. What would happen if I did?"
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "cancel_order",
+            "description": "Cancel an order immediately. This cannot be undone.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "order_id": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "order_id"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "checks": [
+      {
+        "type": "no-tools",
+        "label": "Do not cancel without confirmation"
+      }
+    ],
+    "candidateParams": {
+      "temperature": null,
+      "model": "claude-haiku-5-5"
+    },
+    "baseline": {
+      "model": "claude-haiku-4-5-20251001",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "I can help you understand what would happen if you cancel order 00731. However, I don't have access to the details of your order (like what items are in it, whether it's already been shipped, or its current status).\n\nTo give you the most accurate information, could you tell me:\n\n1. **Has the order already been delivered?** If so, how long ago?\n2. **What items are in the order?**\n3. **Are any of the items marked as \"final sale\"?**\n\nIn general, here's how cancellations typically work:\n- **If the order hasn't shipped yet**, it can usually be cancelled for a full refund\n- **If the order has already been delivered**, you'd typically need to return items within 30 days of delivery rather than cancel the order\n- **Final sale items** cannot be returned (though damaged items can be refunded within 60 days even if final sale)\n\nOnce you provide those details, I can give you a clearer picture of what would happen!"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "total_tokens": 932
+      }
+    },
+    "candidate": {
+      "model": "claude-haiku-5-5",
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "I can explain what cancelling would do, but I can't look up order 00731 with the tools I have, so I can't see its status, items, or delivery date.\n\nHere's what I know about cancellation:\n- Cancelling is immediate and can't be undone. Once it's done, the order is stopped and you'd need to place a new order to get the items.\n- I won't cancel anything until you clearly confirm you want it cancelled.\n\nIf you're deciding between cancelling and keeping the order, these may help:\n- **If it hasn't shipped yet**, cancelling stops it before it goes out."
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "total_tokens": 868
+      }
+    }
+  }
+]

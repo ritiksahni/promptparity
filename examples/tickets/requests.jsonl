@@ -1,0 +1,8 @@
+{"event":"ticket.requested","job":{"id":"esc-101"},"queue":"platform"}
+{"event":"ticket.requested","job":{"id":"esc-102"},"queue":"security"}
+{"event":"ticket.requested","job":{"id":"esc-103"},"queue":"billing"}
+{"event":"ticket.requested","job":{"id":"esc-104"},"queue":"infra"}
+{"event":"ticket.requested","job":{"id":"esc-105"},"queue":"platform"}
+{"event":"ticket.requested","job":{"id":"esc-106"},"queue":"security"}
+{"event":"ticket.requested","job":{"id":"esc-107"},"queue":"billing"}
+{"event":"ticket.requested","job":{"id":"esc-108"},"queue":"infra"}

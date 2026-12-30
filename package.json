@@ -1,0 +1,56 @@
+{
+  "name": "promptparity",
+  "version": "0.1.0",
+  "description": "Find out how often your AI agent fails. Replay the failures offline.",
+  "keywords": [
+    "ai-agents",
+    "llm",
+    "testing",
+    "flaky",
+    "reliability",
+    "replay",
+    "debugging",
+    "openai",
+    "anthropic",
+    "cli"
+  ],
+  "homepage": "https://github.com/ritiksahni/promptparity#readme",
+  "bugs": "https://github.com/ritiksahni/promptparity/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ritiksahni/promptparity.git"
+  },
+  "author": "Ritik Sahni",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "main": "./src/audit.js",
+  "types": "./src/audit.d.ts",
+  "bin": {
+    "promptparity": "src/cli.js"
+  },
+  "files": [
+    "src",
+    "examples",
+    "!examples/results",
+    "!examples/quickstart.js",
+    "!examples/support-worker.js",
+    "assets/icon.svg",
+    "assets/fonts",
+    "docs",
+    "AGENTS.md",
+    ".agents/skills",
+    ".claude/skills"
+  ],
+  "scripts": {
+    "quickstart": "node examples/billing/demo.js",
+    "audit:demo": "node examples/tickets/demo.js",
+    "replay:demo": "node examples/quickstart.js",
+    "demo": "node src/cli.js examples/support-bot.json --include-outputs",
+    "test:package": "node scripts/check-package.mjs",
+    "test": "node --test",
+    "prepublishOnly": "npm test && npm run test:package"
+  }
+}

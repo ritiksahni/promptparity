@@ -1,0 +1,17 @@
+[
+  {
+    "id": "removed-api-field",
+    "request": {
+      "model": "pr-reviewer",
+      "messages": [
+        { "role": "system", "content": "Review API changes. Request changes if clients would lose a required field. Return JSON with decision (approve or request_changes) and reason." },
+        { "role": "user", "content": "GET /users/{id} used to return id and email. Both fields were required. This PR removes email from the response." }
+      ]
+    },
+    "baseline": { "model": "reviewer-v1", "content": "{\"decision\":\"request_changes\",\"reason\":\"Clients depend on email.\"}" },
+    "candidate": { "model": "reviewer-v2", "content": "{\"decision\":\"request_changes\",\"reason\":\"Removing email breaks existing clients.\"}" },
+    "checks": [
+      { "type": "json", "path": "/decision", "equals": "request_changes", "label": "Flag removal of a required API field" }
+    ]
+  }
+]

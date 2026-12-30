@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fetch-diff",
+    "request": {
+      "model": "gpt-4o",
+      "messages": [
+        { "role": "system", "content": "Use the get_diff tool to read pull requests." },
+        { "role": "user", "content": "Fetch the diff for PR #184 in api." }
+      ],
+      "temperature": 0,
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "get_diff",
+            "description": "Read a pull request diff.",
+            "parameters": {
+              "type": "object",
+              "properties": { "repo": { "type": "string" }, "pr": { "type": "integer" } },
+              "required": ["repo", "pr"],
+              "additionalProperties": false
+            }
+          }
+        }
+      ]
+    },
+    "candidateParams": {
+      "model": "gpt-6-luna",
+      "temperature": null,
+      "reasoning_effort": "none"
+    },
+    "baseline": {
+      "model": "synthetic-reference",
+      "tool_calls": [
+        { "type": "function", "function": { "name": "get_diff", "arguments": "{\"repo\":\"api\",\"pr\":184}" } }
+      ]
+    },
+    "checks": [
+      { "type": "tool", "name": "get_diff", "arguments": { "repo": "api", "pr": 184 }, "label": "Fetch the diff for the right PR" }
+    ]
+  }
+]

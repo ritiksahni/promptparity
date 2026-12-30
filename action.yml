@@ -1,0 +1,31 @@
+name: PromptParity
+description: Compare model behavior and fail CI on broken responses, unresolved changes or failed checks.
+branding:
+  icon: check-circle
+  color: green
+inputs:
+  suite:
+    description: JSON or JSONL test suite in the checkout
+    required: true
+  baseline:
+    description: Live baseline model ID or @request. Omit to use recordings.
+  candidate:
+    description: Live candidate model ID or @request. Omit to use recordings.
+  decisions:
+    description: Reviewed patterns file. Defaults to promptparity.decisions.json when present.
+  repeat:
+    description: Number of trials per live candidate (1 to 20)
+    default: "1"
+  out:
+    description: Directory for HTML, JSON, JUnit and SHA256SUMS
+    default: migration-report
+outputs:
+  verdict:
+    description: passed, blocked or incomplete
+  regressions:
+    description: Number of checks that passed on the baseline and failed on the candidate
+  report-sha256:
+    description: SHA-256 of report.json
+runs:
+  using: node24
+  main: src/action.js

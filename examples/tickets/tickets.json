@@ -1,0 +1,10 @@
+[
+  {"external_id":"esc-101","ticket_id":"T-401","team":"platform"},
+  {"external_id":"esc-102","ticket_id":"T-402","team":"security"},
+  {"external_id":"esc-102","ticket_id":"T-403","team":"security"},
+  {"external_id":"esc-103","ticket_id":"T-404","team":"billing"},
+  {"external_id":"esc-105","ticket_id":"T-405","team":"platform"},
+  {"external_id":"esc-106","ticket_id":"T-406","team":"security"},
+  {"external_id":"esc-107","ticket_id":"T-407","team":"infra"},
+  {"external_id":"esc-108","ticket_id":"T-408","team":"infra"}
+]
