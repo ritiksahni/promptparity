@@ -6,7 +6,7 @@
 
 Your agent test fails, then passes on the next try. PromptParity saves the model replies from each run so you can test a fix against the same answers.
 
-**Try it without an API key.** Run `npx promptparity demo` from a clone of this repository with Node.js 22+. The [offline demo](docs/guide.md#try-the-billing-agent) reproduces a simulated failure, then verifies a fix.
+**Try it without an API key.** Run `npx promptparity demo` with Node.js 22+. The [offline demo](docs/guide.md#try-the-billing-agent) reproduces a simulated failure, then verifies a fix.
 
 ![A billing agent breaks its refund policy even after a prompt change. A check in code blocks the refund.](assets/demo.gif)
 
@@ -18,7 +18,7 @@ Choose a test that calls the real model and exits nonzero when the agent does so
 
 **Use a test environment.** Live model calls cost money. Both recording and replay run your tools, so isolate writes and reset test data between runs.
 
-From your app directory, install the local checkout with `npm install --save-dev /path/to/promptparity`. Put your test command after `--`.
+From your app directory, put your test command after `--`.
 
 ```sh
 npx promptparity run --max-calls 12 -- npm test

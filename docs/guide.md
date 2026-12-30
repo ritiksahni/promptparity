@@ -6,7 +6,7 @@ PromptParity starts your command, records the model traffic it sends through a l
 
 ## Try the billing agent
 
-From a clone of this repository, run `npx promptparity demo` with Node.js 22+. The [billing agent](../examples/billing/agent.js) handles two emails. The [fake provider](../examples/billing/provider.js) deliberately queues a second, ineligible refund on run two.
+Run `npx promptparity demo` with Node.js 22+. The [billing agent](../examples/billing/agent.js) handles two emails. The [fake provider](../examples/billing/provider.js) deliberately queues a second, ineligible refund on run two.
 
 ```text
 8/8 calls matched · 0 provider requests
@@ -26,7 +26,7 @@ npx promptparity replay run-2 -- node examples/billing/agent.js --queue --check-
 
 **Use test data and isolated tools.** Both live runs and offline replays can send emails, change a database or issue refunds. Reset test state between runs. Mock external side effects and leave the model client connected to the proxy.
 
-From your application directory, run `npm install --save-dev /path/to/promptparity` with the path to your local clone. For tested clients see the [compatibility matrix](compatibility.md).
+From your application directory, run `npx promptparity`. To pin a version, run `npm install --save-dev promptparity`. For tested clients see the [compatibility matrix](compatibility.md).
 
 ```sh
 npx promptparity run --max-calls 12 -- npm test
