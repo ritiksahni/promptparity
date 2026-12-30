@@ -25,7 +25,7 @@ const guidance = {
 };
 const help = `Find out how often your AI agent fails. Replay the failures offline.
 
-  npx promptparity run --max-calls 12 -- npm test
+  npx promptparity run --repeat 30 --max-calls 300 -- npm test
   npx promptparity replay last-failed -- npm test
 
   npx promptparity demo

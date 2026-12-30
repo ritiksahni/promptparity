@@ -1,6 +1,6 @@
 {
   "name": "promptparity",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Find out how often your AI agent fails. Replay the failures offline.",
   "keywords": [
     "ai-agents",
