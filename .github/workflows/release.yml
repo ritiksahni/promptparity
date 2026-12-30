@@ -1,0 +1,43 @@
+# Publishes to npm when a GitHub release is published.
+# npm trusts this exact file name, so renaming it breaks publishing.
+name: Release
+on:
+  release:
+    types: [published]
+permissions:
+  contents: read
+
+jobs:
+  npm:
+    if: ${{ !github.event.release.prerelease }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write # Proves to npm which workflow is publishing. No token is stored.
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+          package-manager-cache: false
+      - name: Check the tag, version and branch
+        env:
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          version="$(node -p "require('./package.json').version")"
+          if [ "$TAG" != "v$version" ]; then
+            echo "::error::The release tag is $TAG but package.json says $version. The tag should be v$version."
+            exit 1
+          fi
+          if ! git merge-base --is-ancestor HEAD origin/main; then
+            echo "::error::This release is not on main. Merge it first."
+            exit 1
+          fi
+      - run: npm test
+      - run: npm run test:package
+      # The tests above already ran, so skip the pre-publish hook that repeats them.
+      - run: npm publish --ignore-scripts
