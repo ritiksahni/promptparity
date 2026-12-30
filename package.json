@@ -1,7 +1,7 @@
 {
   "name": "promptparity",
   "version": "0.1.2",
-  "description": "Test your AI agent before your customers do. Run its test many times, count the failures and replay any of them offline.",
+  "description": "Find out how often your AI agent fails. Replay the failures offline.",
   "keywords": [
     "ai-agents",
     "llm",

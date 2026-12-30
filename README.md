@@ -2,7 +2,7 @@
 
 # PromptParity
 
-**Test your AI agent before your customers do.**
+**Find out how often your AI agent fails. Replay the failures offline.**
 
 The same agent, given the same instruction, can get it right three times and wrong the fourth. PromptParity runs your test many times with the real model, counts the failures, and saves each run so you can replay it.
 
